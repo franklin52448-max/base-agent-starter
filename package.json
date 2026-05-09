@@ -1,0 +1,23 @@
+{
+  "name": "base-agent-starter",
+  "version": "1.0.0",
+  "description": "Production-ready starter for building AI agents on Base (Coinbase L2) with USDC payments, smart accounts, and gas sponsorship",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "deploy:testnet": "npx hardhat run scripts/deploy.ts --network base-sepolia",
+    "deploy:mainnet": "npx hardhat run scripts/deploy.ts --network base"
+  },
+  "dependencies": {
+    "viem": "^2.21.0",
+    "@coinbase/onchainkit": "^0.35.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "@types/node": "^22.0.0"
+  }
+}
